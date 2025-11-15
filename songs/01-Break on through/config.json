@@ -1,0 +1,27 @@
+{
+  "sceneName": "Break on through",
+  "sources": [
+    {
+      "name": "Break on Through Video",
+      "type": "media",
+      "kind": "ffmpeg_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/OBScli/songs/01-Break on through/Break on Through.mov",
+        "hw_decode": true,
+        "close_when_inactive": true,
+        "looping": false
+      },
+      "audio": {
+        "volume": 1.0,
+        "muted": false,
+        "monitoring": 2
+      }
+    }
+  ],
+  "metadata": {
+    "status": "configured",
+    "notes": "Video with audio, plays once, monitors to MacBook speakers",
+    "updatedAt": "2025-11-15T14:35:00.000Z"
+  }
+}

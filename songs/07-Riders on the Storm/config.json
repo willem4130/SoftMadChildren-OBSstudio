@@ -1,0 +1,56 @@
+{
+  "sceneName": "Riders on the Storm",
+  "sources": [
+    {
+      "name": "Audio Storm FILL",
+      "type": "media",
+      "kind": "ffmpeg_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/Desktop/Main Folders/Drummen/Bands/Soft Mad Children/PRODUCTION/AudioFiles/_Riders FILL.wav",
+        "close_when_inactive": true
+      },
+      "audio": {
+        "volume": 1,
+        "muted": false,
+        "monitoring": 2
+      }
+    },
+    {
+      "name": "Video_Riders on the Storm_noAudio",
+      "type": "media",
+      "kind": "ffmpeg_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/Desktop/Main Folders/Drummen/Bands/Soft Mad Children/PRODUCTION/ArtworkVideos/Zonder audio/RidersNoAudio 1080p.mp4",
+        "hw_decode": false,
+        "close_when_inactive": true
+      },
+      "audio": {
+        "volume": 1,
+        "muted": false,
+        "monitoring": 0
+      }
+    },
+    {
+      "name": "Audio_Storm",
+      "type": "media",
+      "kind": "ffmpeg_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/Desktop/Main Folders/Drummen/Bands/Soft Mad Children/PRODUCTION/AudioFiles/_Riders DEF audio.wav",
+        "hw_decode": false,
+        "close_when_inactive": true
+      },
+      "audio": {
+        "volume": 1,
+        "muted": false,
+        "monitoring": 2
+      }
+    }
+  ],
+  "metadata": {
+    "extractedFrom": "OBS LiveGigs.json",
+    "extractedAt": "2025-11-15T13:53:45.615Z"
+  }
+}

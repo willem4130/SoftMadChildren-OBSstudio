@@ -1,0 +1,19 @@
+{
+  "sceneName": "Alabama song",
+  "sources": [
+    {
+      "name": "Alabama Text",
+      "type": "image",
+      "kind": "image_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/OBScli/songs/14-Alabama song/Where is your will to be weird_2.png"
+      }
+    }
+  ],
+  "metadata": {
+    "status": "configured",
+    "notes": "Text image display",
+    "updatedAt": "2025-11-15T14:30:00.000Z"
+  }
+}

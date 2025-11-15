@@ -1,0 +1,56 @@
+{
+  "sceneName": "Indianen + quote",
+  "sources": [
+    {
+      "name": "Indianen_Video+Audio",
+      "type": "media",
+      "kind": "ffmpeg_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/Desktop/Main Folders/Drummen/Bands/Soft Mad Children/PRODUCTION/ArtworkVideos/Met audio/Sioux Ritual Dance 1080p.mp4",
+        "hw_decode": true,
+        "close_when_inactive": true
+      },
+      "audio": {
+        "volume": 1,
+        "muted": false,
+        "monitoring": 2
+      }
+    },
+    {
+      "name": "Quote Image",
+      "type": "image",
+      "kind": "image_source",
+      "visible": false,
+      "settings": {
+        "file": "/Users/willemvandenberg/OBScli/songs/19-Indianen + quote/Indian, indian what did you die for?.png"
+      },
+      "transitions": {
+        "show_transition": {
+          "name": "fade_transition",
+          "duration": 1000
+        },
+        "hide_transition": {
+          "name": "fade_transition",
+          "duration": 1000
+        }
+      }
+    }
+  ],
+  "automation": {
+    "triggers": [
+      {
+        "event": "media_ended",
+        "source": "Indianen_Video+Audio",
+        "action": "show_source",
+        "target": "Quote Image",
+        "description": "Show quote image with fade-in when video ends"
+      }
+    ]
+  },
+  "metadata": {
+    "status": "configured",
+    "notes": "Video plays first, quote image fades in when video ends",
+    "updatedAt": "2025-11-15T14:12:00.000Z"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "obs-scene-automation",
+  "version": "1.0.0",
+  "description": "Automated OBS scene creation for live gigs",
+  "type": "module",
+  "scripts": {
+    "create-scenes": "node scripts/create-scenes.js",
+    "test-connection": "node scripts/test-connection.js"
+  },
+  "keywords": [
+    "obs",
+    "obs-websocket",
+    "automation",
+    "live-performance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "obs-websocket-js": "^5.0.6",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {}
+}

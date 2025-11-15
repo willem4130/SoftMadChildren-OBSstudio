@@ -1,0 +1,19 @@
+{
+  "sceneName": "Logo's plus andere artwork elementen in verschillende kleuren",
+  "sources": [
+    {
+      "name": "SMD Logo Yellow",
+      "type": "image",
+      "kind": "image_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/OBScli/songs/00b-Logo's plus andere artwork elementen in verschillende kleuren/Logo SMD yellow.png"
+      }
+    }
+  ],
+  "metadata": {
+    "status": "configured",
+    "notes": "Placeholder logo scene",
+    "updatedAt": "2025-11-15T14:30:00.000Z"
+  }
+}

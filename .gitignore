@@ -1,0 +1,19 @@
+node_modules/
+.env
+.DS_Store
+*.log
+
+# Keep song folders but ignore large media files
+songs/**/*.mp4
+songs/**/*.mov
+songs/**/*.avi
+songs/**/*.wav
+songs/**/*.mp3
+songs/**/*.m4a
+songs/**/*.jpg
+songs/**/*.png
+songs/**/*.gif
+
+# Keep config files
+!songs/**/config.json
+!songs/README.md

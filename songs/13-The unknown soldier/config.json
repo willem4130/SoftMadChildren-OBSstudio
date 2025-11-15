@@ -1,0 +1,38 @@
+{
+  "sceneName": "Unknown soldier",
+  "sources": [
+    {
+      "name": "Bells",
+      "type": "media",
+      "kind": "ffmpeg_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/Desktop/Main Folders/Drummen/Bands/Soft Mad Children/PRODUCTION/AudioFiles/Bells_Unknown Soldier.wav"
+      },
+      "audio": {
+        "volume": 1,
+        "muted": false,
+        "monitoring": 2
+      }
+    },
+    {
+      "name": "Shot",
+      "type": "media",
+      "kind": "ffmpeg_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/Desktop/Main Folders/Drummen/Bands/Soft Mad Children/PRODUCTION/AudioFiles/Shot_Unknown soldier.wav",
+        "close_when_inactive": true
+      },
+      "audio": {
+        "volume": 1,
+        "muted": false,
+        "monitoring": 2
+      }
+    }
+  ],
+  "metadata": {
+    "extractedFrom": "OBS LiveGigs.json",
+    "extractedAt": "2025-11-15T13:53:45.615Z"
+  }
+}

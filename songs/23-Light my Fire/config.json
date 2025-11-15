@@ -1,0 +1,25 @@
+{
+  "sceneName": "Light my Fire",
+  "sources": [
+    {
+      "name": "LightmyFire video",
+      "type": "media",
+      "kind": "ffmpeg_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/Desktop/Main Folders/Drummen/Bands/Soft Mad Children/PRODUCTION/ArtworkVideos/Zonder audio/Light%20My%20Fire%201080p.mp4",
+        "hw_decode": true,
+        "close_when_inactive": true
+      },
+      "audio": {
+        "volume": 0,
+        "muted": true,
+        "monitoring": 0
+      }
+    }
+  ],
+  "metadata": {
+    "extractedFrom": "OBS LiveGigs.json",
+    "extractedAt": "2025-11-15T13:53:45.616Z"
+  }
+}

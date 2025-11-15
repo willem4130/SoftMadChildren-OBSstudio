@@ -1,0 +1,27 @@
+{
+  "sceneName": "Five to one",
+  "sources": [
+    {
+      "name": "Five to one Video",
+      "type": "media",
+      "kind": "ffmpeg_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/OBScli/songs/15-Five to one/No one here gets out alive.mp4",
+        "hw_decode": true,
+        "close_when_inactive": true,
+        "looping": false
+      },
+      "audio": {
+        "volume": 1.0,
+        "muted": false,
+        "monitoring": 2
+      }
+    }
+  ],
+  "metadata": {
+    "status": "configured",
+    "notes": "Video with audio, plays once, monitors to MacBook speakers",
+    "updatedAt": "2025-11-15T14:30:00.000Z"
+  }
+}

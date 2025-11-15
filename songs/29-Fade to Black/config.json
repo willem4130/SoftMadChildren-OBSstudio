@@ -1,0 +1,23 @@
+{
+  "sceneName": "Fade to Black",
+  "sources": [
+    {
+      "name": "Background",
+      "type": "image",
+      "kind": "image_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/Desktop/Screenshot 2025-03-29 at 19.06.31.png"
+      },
+      "audio": {
+        "volume": 1,
+        "muted": false,
+        "monitoring": 0
+      }
+    }
+  ],
+  "metadata": {
+    "extractedFrom": "OBS LiveGigs.json",
+    "extractedAt": "2025-11-15T13:53:45.615Z"
+  }
+}

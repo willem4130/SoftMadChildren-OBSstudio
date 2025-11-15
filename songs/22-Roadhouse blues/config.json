@@ -1,0 +1,27 @@
+{
+  "sceneName": "Roadhouse blues",
+  "sources": [
+    {
+      "name": "Roadhouse blues Video",
+      "type": "media",
+      "kind": "ffmpeg_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/OBScli/songs/22-Roadhouse blues/Soft Mad Children - Roadhouse Blues (1).mov",
+        "hw_decode": true,
+        "close_when_inactive": true,
+        "looping": false
+      },
+      "audio": {
+        "volume": 1.0,
+        "muted": false,
+        "monitoring": 2
+      }
+    }
+  ],
+  "metadata": {
+    "status": "configured",
+    "notes": "Video with audio, plays once, monitors to MacBook speakers",
+    "updatedAt": "2025-11-15T14:30:00.000Z"
+  }
+}

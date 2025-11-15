@@ -1,0 +1,25 @@
+{
+  "sceneName": "Indianen",
+  "sources": [
+    {
+      "name": "Indianen_Video+Audio",
+      "type": "media",
+      "kind": "ffmpeg_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/Desktop/Main Folders/Drummen/Bands/Soft Mad Children/PRODUCTION/ArtworkVideos/Met audio/Sioux Ritual Dance 1080p.mp4",
+        "hw_decode": true,
+        "close_when_inactive": true
+      },
+      "audio": {
+        "volume": 1,
+        "muted": false,
+        "monitoring": 2
+      }
+    }
+  ],
+  "metadata": {
+    "extractedFrom": "OBS LiveGigs.json",
+    "extractedAt": "2025-11-15T13:53:45.616Z"
+  }
+}

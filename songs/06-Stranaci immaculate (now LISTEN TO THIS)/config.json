@@ -1,0 +1,19 @@
+{
+  "sceneName": "Stranaci immaculate (now LISTEN TO THIS)",
+  "sources": [
+    {
+      "name": "Stoned Immaculate Text",
+      "type": "image",
+      "kind": "image_source",
+      "visible": true,
+      "settings": {
+        "file": "/Users/willemvandenberg/OBScli/songs/06-Stranaci immaculate (now LISTEN TO THIS)/Stoned Immaculate_Text.png"
+      }
+    }
+  ],
+  "metadata": {
+    "status": "configured",
+    "notes": "Text image display",
+    "updatedAt": "2025-11-15T14:30:00.000Z"
+  }
+}

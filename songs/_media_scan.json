@@ -1,0 +1,72 @@
+{
+  "totalScenes": 29,
+  "scenesWithMedia": 6,
+  "scenes": [
+    {
+      "folder": "06-Stranaci immaculate (now LISTEN TO THIS)",
+      "sceneName": "Stranaci immaculate (now LISTEN TO THIS)",
+      "mediaFiles": [
+        {
+          "name": "Stoned Immaculate_Text.png",
+          "path": "/Users/willemvandenberg/OBScli/songs/06-Stranaci immaculate (now LISTEN TO THIS)/Stoned Immaculate_Text.png",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "folder": "14-Alabama song",
+      "sceneName": "Alabama song",
+      "mediaFiles": [
+        {
+          "name": "Where is your will to be weird_2.png",
+          "path": "/Users/willemvandenberg/OBScli/songs/14-Alabama song/Where is your will to be weird_2.png",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "folder": "15-Five to one",
+      "sceneName": "Five to one",
+      "mediaFiles": [
+        {
+          "name": "No one here gets out alive.mp4",
+          "path": "/Users/willemvandenberg/OBScli/songs/15-Five to one/No one here gets out alive.mp4",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "folder": "19-Indianen + quote",
+      "sceneName": "Indianen + quote",
+      "mediaFiles": [
+        {
+          "name": "Indian, indian what did you die for?.png",
+          "path": "/Users/willemvandenberg/OBScli/songs/19-Indianen + quote/Indian, indian what did you die for?.png",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "folder": "22-Roadhouse blues",
+      "sceneName": "Roadhouse blues",
+      "mediaFiles": [
+        {
+          "name": "Soft Mad Children - Roadhouse Blues (1).mov",
+          "path": "/Users/willemvandenberg/OBScli/songs/22-Roadhouse blues/Soft Mad Children - Roadhouse Blues (1).mov",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "folder": "26-Logo's plus andere artwork elementen in verschillende kleuren",
+      "sceneName": "Logo's plus andere artwork elementen in verschillende kleuren",
+      "mediaFiles": [
+        {
+          "name": "Logo SMD yellow.png",
+          "path": "/Users/willemvandenberg/OBScli/songs/26-Logo's plus andere artwork elementen in verschillende kleuren/Logo SMD yellow.png",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}
